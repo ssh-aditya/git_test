@@ -3,8 +3,10 @@
 "git add" command adds file to the staging area in Git. The staging area is part of the two-step process for making a commit in Git
 
 git commit -m "Add " command commits the file
+git commit -m "Edit " command commits the file
 
 "git log" shows details which include the author who made the commit and the date and time of when the commit was made
 
 use "git add ." command all files in the current directory and all subsequent directories to the staging area.
 
+"git push origin main" or "git push" to push work in github.
